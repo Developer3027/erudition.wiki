@@ -6,6 +6,8 @@ This site will be a subscription site that will hold my notes and give created c
 
 Table of Contents
 
+Git and Github
+
 Client
 
 * [Server]('https://github.com/Developer3027/erudition/wiki/Server')  
