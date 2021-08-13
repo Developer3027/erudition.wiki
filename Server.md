@@ -1,7 +1,7 @@
-# Express Server #
+# Express Server
 I am using Express to code the server which means I am using NodeJs to run Express.
 
-### ESM ###
+### ESM
 You may have noticed in the package json that I am using esm. So what is esm? It is a ECMAScript module loader.
 
 NodeJs gives you the require function. That function's job is to load modules and make them available to use. So with the require syntax you would bring in express and use it like this:
@@ -26,3 +26,13 @@ import myFunction from 'myFunctionFile.js';
 You will get a error if it does not have that file extension on the end.
 
 With esm I don't have to remember the *.js* extension. I used esm in the package.json script file to review my code on start. No bringing it into the server file, no config, no forgetting a file extension, no babel. It just works, and I am good with that.
+
+### Database
+There are a few ways to handle connecting the database. One way is to import mongoose into server.js and use the connect function supplied by mongoose. This function will take two arguments. The first argument is the uri or connection string, the second argument is a config object to configure MongoDb. It would look like this:
+
+```mongoose.connect(process.env.MONGO_URI, {
+    useUnifiedTopology: true,
+    useNewUrlParser: true,
+    useCreateIndex: true,
+    useFindAndModify: false
+});```
