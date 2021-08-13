@@ -13,6 +13,8 @@ Above, after installing express with *npm i express*, you use it in the server f
 
 This is fine and still works well, but with es2015 came *import* which react uses heavily. So it would be really it would be really nice to use the same syntax for the server as well. Node has not got around to fixing this problem yet. They do have a patch that allows you to use the import syntax. Research on the internet gives all sorts of ways and could include configuring babel. According to the Node js docs, __files that end with *.mjs* will be treated as es-6 and can use *import* instead of *require*. Also any file ending in *.js* where the nearest package.json has the *"type"* field with the value of *"module"*.__
 
+That link is [here]('https://nodejs.org/docs/latest-v15.x/api/packages.html')
+
 In other words, add this to your package.json:</br>
 "type": "module",   
 You can put it under "main": "server.js" and before "scripts": {}  
